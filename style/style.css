@@ -1,0 +1,108 @@
+
+.body{
+    background-color:black;
+    border:5px solid greenyellow;
+    border-bottom: 1px solid black;
+     border-left: 5px solid greenyellow;
+     border-bottom: 5px solid red;
+     border-width: 20px;
+     margin
+}
+
+.navbar{
+   margin:10px;
+   padding:10px;
+}
+
+.batch{
+ gap:10px;
+justify-content:center;
+display:flex;
+align-items:center;
+
+}
+
+.colo{
+    font-size:50px;
+    color:rgba(255, 0, 0, 0.938)  
+    
+}
+
+.deve{
+    margin: top 100px;
+}
+
+.color{
+    color:rgb(218, 165, 32);
+    font-size:30px;
+}
+
+.imge{
+    display:flex;
+    justify-content:center;
+}
+
+.img{
+    border-radius:100px;
+    border:5px solid goldenrod;
+    border-bottom:4px  black;
+    
+}
+
+.name{
+    text-align:center;
+    font-size: 18px;
+    color:rgba(255, 255, 255, 0.932);
+}
+
+.join{
+    font-size: 25px;
+    color:rgba(255, 255, 255, 0.774);
+    font-weight:bold;
+}
+
+.program{
+    width:10px;
+    height: 10px;
+}
+
+.hero{
+    display:flex;
+    justify-content:center;
+    font-size:20px;
+    font-style:normal;
+  color:white;
+    margin-right:100px;
+}
+
+.pro-img{
+    width:50px;
+    height:60px;
+    border-radius:20px;
+    padding:15px;
+    margin-top:15px
+}
+
+.title{
+    margin-left:380px;
+    color:white;
+    font-size:18px;
+    margin-top:60px;
+}
+
+.shopno{
+    margin-left:380px;
+    color:rgba(255, 255, 255, 0.5);
+    font-size:14px;
+    
+}
+
+.massage{
+    margin-bottom:50px
+}
+
+.by{
+    color: yellow;
+    font-style:italic;
+    margin-left: 10px;
+}
